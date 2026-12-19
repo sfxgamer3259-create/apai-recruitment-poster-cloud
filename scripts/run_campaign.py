@@ -298,9 +298,15 @@ def generate_concept_with_gemini(
                 continue
             body = resp.json()
             text_out = ""
-            for item in body.get("outputs", []):
-                if item.get("type") == "text" and item.get("text"):
-                    text_out += item["text"]
+            for step in body.get("steps", []):
+                if step.get("type") == "model_output":
+                    for block in step.get("content", []):
+                        if block.get("type") == "text" and block.get("text"):
+                            text_out += block["text"] + "\n"
+            if not text_out:
+                for item in body.get("outputs", []):
+                    if item.get("type") == "text" and item.get("text"):
+                        text_out += item["text"] + "\n"
             parsed = extract_json_object(text_out)
             if not parsed or not isinstance(parsed.get("winner"), dict):
                 continue
@@ -366,7 +372,7 @@ def render_poster_html(
         raise FileNotFoundError(f"Studio base missing: {base_path}")
 
     benefits = concept.get("benefits") or FALLBACK_CONCEPTS[0]["benefits"]
-    short_b = [b[:28] for b in benefits]
+    short_b = [b[:40] for b in benefits]
 
     replacements = {
         "{{BASE_IMAGE_DATA_URI}}": encode_image_data_uri(base_path),
