@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+samples/
+data/latest_job.json
+*.tmp.png
+*.tmp.html

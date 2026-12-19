@@ -1,0 +1,20 @@
+[
+  {
+    "job_id": "LOCAL_20261218_0200",
+    "date_myt": "2026-12-18",
+    "slot_myt": "18/12/2026 02:00 MYT",
+    "style_variant": "OFFICE_HOLOGRAM_LADDER",
+    "studio_base": "office_01.jpg",
+    "headline": "Ubah Jalan Cerita Hidup Kau.",
+    "subheadline": "Jangan ikut skrip lama. Jom bina tapak kerjaya sendiri di Tawau!"
+  },
+  {
+    "job_id": "LOCAL_20261219_0915",
+    "date_myt": "2026-12-19",
+    "slot_myt": "19/12/2026 09:15 MYT",
+    "style_variant": "SKY_HQ_NOTIFICATION",
+    "studio_base": "sky_01.jpg",
+    "headline": "MASA DEPAN KAU TENGAH CALL.",
+    "subheadline": "Angkat peluang, bukan sekadar tengok orang lain naik level!"
+  }
+]
