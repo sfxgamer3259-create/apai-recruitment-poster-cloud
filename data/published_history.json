@@ -32,5 +32,21 @@
     "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261219_1342.jpg",
     "caption": "Sampai bila nak tunggu peluang datang sendiri? 🚀\n\nJom Level Up diri, kemahiran jualan & laluan kerjaya bersama TEAM APAI | COWAY TAWAU!\n\n✅ Peluang Full Time & Part Time\n✅ Komisen & bonus mengikut prestasi\n✅ Latihan & bimbingan penuh dari kosong\n✅ Support team anak muda yang solid di Tawau\n✅ Laluan kerjaya jelas: Agent → Team Leader → Manager\n\n🎯 Sasaran Umur: 19–29 TAHUN\n📲 WhatsApp Apai Coway sekarang: 019-344 1947\n📍 Coway Tawau, Sabah\n\n#TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway #TawauSabah",
     "dry_run": false
+  },
+  {
+    "job_id": "CLOUD_20261220_102912",
+    "date_myt": "2026-12-20",
+    "slot_myt": "20/12/2026 10:29 MYT",
+    "style_variant": "OFFICE_HOLOGRAM_LADDER",
+    "studio_base": "office_02.jpg",
+    "template": "office_hologram_ladder.html",
+    "headline": "BUKA MASA DEPAN HOLO CAREER KAU",
+    "subheadline": "Bina kerjaya moden Team Apai Coway Tawau. Jom naik level manager!",
+    "score": 98,
+    "model": "gemini-3.5-flash-lite",
+    "poster_file": "published/APAI_20261220_1029.jpg",
+    "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261220_1029.jpg",
+    "caption": "Khas untuk anak muda Tawau 19-29 tahun! Jom sertai Team Apai Coway Tawau. Rasai pengalaman kerjaya gaya hologram moden dengan sokongan team yang mantap. Full Time & Part Time diterima, komisen & bonus ikut prestasi, latihan penuh disediakan bersama laluan pantas naik pangkat ke Manager! WhatsApp segera ke 019-344 1947 untuk mula. #TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway",
+    "dry_run": false
   }
 ]
