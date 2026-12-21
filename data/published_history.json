@@ -48,5 +48,21 @@
     "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261220_1029.jpg",
     "caption": "Khas untuk anak muda Tawau 19-29 tahun! Jom sertai Team Apai Coway Tawau. Rasai pengalaman kerjaya gaya hologram moden dengan sokongan team yang mantap. Full Time & Part Time diterima, komisen & bonus ikut prestasi, latihan penuh disediakan bersama laluan pantas naik pangkat ke Manager! WhatsApp segera ke 019-344 1947 untuk mula. #TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway",
     "dry_run": false
+  },
+  {
+    "job_id": "CLOUD_20261221_104715",
+    "date_myt": "2026-12-21",
+    "slot_myt": "21/12/2026 10:47 MYT",
+    "style_variant": "SKY_HQ_NOTIFICATION",
+    "studio_base": "sky_02.jpg",
+    "template": "sky_hq_notification.html",
+    "headline": "SIGNAL KERjaya MASUK SEKARANG",
+    "subheadline": "Ubah cara kerja kau jadi lebih bebas dan berbaloi di Tawau.",
+    "score": 96,
+    "model": "gemini-3.5-flash-lite",
+    "poster_file": "published/APAI_20261221_1047.jpg",
+    "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261221_1047.jpg",
+    "caption": "Khas untuk korang yang berumur 19-29 tahun di Tawau! Bosan dengan routine biasa? Jom bina kerjaya hebat bersama Coway Tawau. Full Time & Part Time, ada latihan penuh, bimbingan rapat & support team paling solid. Nak tahu lebih lanjut? Terus WhatsApp 019-344 1947 sekarang! #TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway",
+    "dry_run": false
   }
 ]
