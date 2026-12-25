@@ -112,5 +112,21 @@
     "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261224_1042.jpg",
     "caption": "Khas untuk anak muda Tawau umur 19-29 Tahun! Nak cari rezeki lebih, ada masa sendiri dan team yang padu? Jom sertai Team Apai Coway Tawau sekarang. Full Time & Part Time diterima, latihan lengkap disediakan dari zero sampai jadi leader! Hubungi WhatsApp kami di 019-344 1947 untuk mula. #TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway",
     "dry_run": false
+  },
+  {
+    "job_id": "CLOUD_20261225_104149",
+    "date_myt": "2026-12-25",
+    "slot_myt": "25/12/2026 10:41 MYT",
+    "style_variant": "NEON_STUDIO_LEVELUP",
+    "studio_base": "neon_01.jpg",
+    "template": "neon_studio_levelup.html",
+    "headline": "VYBE KERJAYA LEVEL UP!",
+    "subheadline": "Jom bina masa depan best dengan team paling sporting di Tawau!",
+    "score": 96,
+    "model": "gemini-3.5-flash-lite",
+    "poster_file": "published/APAI_20261225_1041.jpg",
+    "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261225_1041.jpg",
+    "caption": "Khas untuk anak muda Tawau umur 19-29 tahun yang nak cari peluang kerjaya fleksibel dan vibe kerja best! Jom join Coway Tawau bersama Team Apai. Latihan dan bimbingan penuh disediakan untuk bantu kau capai matlamat. Hubungi kami sekarang di WhatsApp 019-344 1947 untuk mula. #TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway",
+    "dry_run": false
   }
 ]
