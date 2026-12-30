@@ -192,5 +192,21 @@
     "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261229_1154.jpg",
     "caption": "Khas untuk anak muda 19-29 Tahun di Tawau! Jom bina masa depan dengan gaya Office Hologram Ladder bersama Coway Tawau. Full Time & Part Time, Komisen & Bonus Ikut Prestasi, Latihan & Bimbingan Disediakan, Support Team Solid Tawau, dan Laluan Agent -> Team Leader -> Manager. Hubungi Team Apai sekarang di WhatsApp 019-344 1947! #TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway",
     "dry_run": false
+  },
+  {
+    "job_id": "CLOUD_20261230_104310",
+    "date_myt": "2026-12-30",
+    "slot_myt": "30/12/2026 10:43 MYT",
+    "style_variant": "SKY_HQ_NOTIFICATION",
+    "studio_base": "sky_01.jpg",
+    "template": "sky_hq_notification.html",
+    "headline": "ALERT KERJAYA MASUK SEKARANG",
+    "subheadline": "Ubah cara kerja, capai gaya hidup bebas dan gah di Tawau.",
+    "score": 96,
+    "model": "gemini-3.5-flash-lite",
+    "poster_file": "published/APAI_20261230_1043.jpg",
+    "image_url": "https://raw.githubusercontent.com/sfxgamer3259-create/apai-recruitment-poster-cloud/main/published/APAI_20261230_1043.jpg",
+    "caption": "Khas untuk korang yang berumur 19-29 tahun di Tawau! Jom ubah masa depan dan bina kerjaya hebat dalam industri gaya hidup sihat bersama Coway Tawau. Full Time & Part Time dialu-alukan dengan Komisen & Bonus Ikut Prestasi, Latihan & Bimbingan Disediakan, serta Support Team Solid Tawau! Naik pangkat dari Agent ke Team Leader dan terus ke Manager. Jangan lepaskan peluang ini! Hubungi segera WhatsApp 019-344 1947 sekarang. #TeamApai #CowayTawau #GenZPower #RoadToManager #ApaiCoway",
+    "dry_run": false
   }
 ]
